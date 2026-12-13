@@ -29,6 +29,11 @@ The business already runs on **Click-to-WhatsApp** (Meta objective `MESSAGES`) a
 **Cold prospecting**
 - Geo: Israel; refine to areas with high religious/observant populations as data allows.
 - Interest/behavior proxies (Meta): interior design, home décor, Judaica/Jewish holidays, hosting/entertaining, newly engaged/married, homeowners. Layer with Hebrew-language.
+- **Boutique/luxury custom furniture studio seekers (B2C end-customers)** — people actively shopping the category we compete in, not just general home décor. Layer these interests/behaviors on top of the religious-household targeting above:
+  - Meta detailed-targeting interests to test (availability varies — validate in Ads Manager): *Furniture, Interior design, Interior designer, Home furnishings, Upholstery, Antique furniture, Boutique, Luxury goods, Home improvement, Handicraft, Woodworking.*
+  - Lookalikes/engagement seeds from people who engaged with competing boutique/bespoke furniture studio pages and designer-furniture content (not just generic furniture retailers) — closer intent match than broad "home décor."
+  - Hebrew search-intent phrases to mirror in ad copy/headlines so Meta's relevance signals and the audience's own query language line up: *סטודיו לריהוט יוקרתי*, *סטודיו רהיטים בוטיקי*, *ריהוט בהתאמה אישית*, *רהיטי יוקרה בהזמנה אישית*, *אטלייה לריהוט מעוצב*, *בית מלאכה לרהיטים בעבודת יד*, *רהיטים בוטיקיים בעבודת יד*, *סטודיו ריפוד יוקרתי*.
+  - Keep this B2C-only (end customers looking to buy, not designers/other studios as partners or competitors).
 - **Lookalikes** from the best source: past purchasers / high-value WhatsApp leads (build once there's enough seed data).
 
 **Warm retargeting**

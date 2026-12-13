@@ -23,6 +23,20 @@ We compete on **craftsmanship + customization + longevity**, not on price. We ar
 **We are:** artisanal, warm, rooted, reverent, uncompromising on quality.
 **We are not:** trendy-disposable, mass-market, impersonal, discount-driven.
 
+### Category / search-intent terms (how end-customers describe what we are)
+
+For targeting and SEO (both paid — `strategy/campaign-strategy.md` — and organic — `grisha-organic-strategy.md`), we should be findable under every natural phrasing a **B2C end customer** (not designers or other studios) uses for this category. Weave these in where they fit naturally — never as a keyword-stuffed list:
+
+- סטודיו לריהוט יוקרתי בהתאמה אישית
+- סטודיו רהיטים בוטיקי
+- אטלייה לריהוט מעוצב
+- בית מלאכה לרהיטים בעבודת יד
+- רהיטי יוקרה בהזמנה אישית
+- רהיטים בוטיקיים בעבודת יד
+- סטודיו ריפוד יוקרתי
+
+In English (for Meta interest-targeting notes and any English-facing copy): *boutique luxury custom furniture studio, bespoke upholstered furniture studio, made-to-order luxury furniture atelier.*
+
 ## Core value proposition
 
 1. **Bespoke / made-to-order (בהתאמה אישית)** — every piece is built to the customer's space, fabric, color, and needs.
